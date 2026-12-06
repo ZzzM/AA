@@ -2,7 +2,7 @@
 ### Added
 
 - 1.1.2 Beta 2 test
-
+---
 ## 1.1.2 Beta 1 - 2024-10-01 
 ### Added
 
