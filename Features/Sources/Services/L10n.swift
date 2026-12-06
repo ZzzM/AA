@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-public struct L10nKey {
+public struct L10nKey : Sendable {
     public let version = "version"
     public let checkForUpdates = "checkForUpdates"
 }
@@ -35,3 +35,12 @@ public enum L10n {
 
 }
 
+public extension String {
+    static func localized(_ key: String) -> String {
+        Bundle.module.localizedString(
+            forKey: key,
+            value: nil,
+            table: nil
+        )
+    }
+}

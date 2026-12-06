@@ -7,19 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9831E07630C46255004D7369 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9831E07530C46255004D7369 /* AppDelegate.swift */; };
+		9831E07830C46288004D7369 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9831E07730C46288004D7369 /* MainWindow.swift */; };
 		9834D4932D259ED9004BA7CB /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9834D4922D259ED9004BA7CB /* WidgetKit.framework */; };
 		9834D4952D259ED9004BA7CB /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9834D4942D259ED9004BA7CB /* SwiftUI.framework */; };
 		9834D4A32D259EDC004BA7CB /* KAIWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9834D4912D259ED9004BA7CB /* KAIWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		9834D4AB2D25A308004BA7CB /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = 9834D4AA2D25A308004BA7CB /* Services */; };
 		9834D52C2D2D8705004BA7CB /* AppIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9834D5252D2D8705004BA7CB /* AppIntent.swift */; };
 		9834D52D2D2D8705004BA7CB /* KAIWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9834D5292D2D8705004BA7CB /* KAIWidget.swift */; };
 		9834D52E2D2D8705004BA7CB /* KAIWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9834D52A2D2D8705004BA7CB /* KAIWidgetBundle.swift */; };
 		9834D52F2D2D8705004BA7CB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9834D5262D2D8705004BA7CB /* Assets.xcassets */; };
+		984096D030C1C8CC0075BD45 /* Features in Frameworks */ = {isa = PBXBuildFile; productRef = 984096CF30C1C8CC0075BD45 /* Features */; };
+		984096D230C1C8D10075BD45 /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = 984096D130C1C8D10075BD45 /* Services */; };
 		98D2477D277EFFF500F2B278 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98D2477C277EFFF500F2B278 /* Assets.xcassets */; };
 		98D9FC612CA57EC7008379A9 /* KAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D9FC602CA57EC7008379A9 /* KAIApp.swift */; };
-		98DD859F2CFE220C000BE727 /* apps in Resources */ = {isa = PBXBuildFile; fileRef = 98DD859E2CFE220C000BE727 /* apps */; };
-		98DD85A12CFF788D000BE727 /* colors_dark_tint in Resources */ = {isa = PBXBuildFile; fileRef = 98DD85A02CFF788D000BE727 /* colors_dark_tint */; };
-		98E2B96E2CA7187E00E7C594 /* Features in Frameworks */ = {isa = PBXBuildFile; productRef = 98E2B96D2CA7187E00E7C594 /* Features */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -47,6 +47,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		9831E07530C46255004D7369 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9831E07730C46288004D7369 /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
 		9834D4912D259ED9004BA7CB /* KAIWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KAIWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		9834D4922D259ED9004BA7CB /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		9834D4942D259ED9004BA7CB /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
@@ -62,8 +64,6 @@
 		98D24781277EFFF500F2B278 /* KAI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KAI.entitlements; sourceTree = "<group>"; };
 		98D9FC602CA57EC7008379A9 /* KAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KAIApp.swift; sourceTree = "<group>"; };
 		98D9FC662CA58A10008379A9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		98DD859E2CFE220C000BE727 /* apps */ = {isa = PBXFileReference; lastKnownFileType = text; path = apps; sourceTree = "<group>"; };
-		98DD85A02CFF788D000BE727 /* colors_dark_tint */ = {isa = PBXFileReference; lastKnownFileType = text; path = colors_dark_tint; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -71,7 +71,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9834D4AB2D25A308004BA7CB /* Services in Frameworks */,
+				984096D230C1C8D10075BD45 /* Services in Frameworks */,
 				9834D4952D259ED9004BA7CB /* SwiftUI.framework in Frameworks */,
 				9834D4932D259ED9004BA7CB /* WidgetKit.framework in Frameworks */,
 			);
@@ -81,7 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				98E2B96E2CA7187E00E7C594 /* Features in Frameworks */,
+				984096D030C1C8CC0075BD45 /* Features in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -133,12 +133,12 @@
 		98D24777277EFFF300F2B278 /* KAI */ = {
 			isa = PBXGroup;
 			children = (
+				98D9FC602CA57EC7008379A9 /* KAIApp.swift */,
+				9831E07530C46255004D7369 /* AppDelegate.swift */,
+				9831E07730C46288004D7369 /* MainWindow.swift */,
 				98D9FC662CA58A10008379A9 /* Info.plist */,
 				98D2477C277EFFF500F2B278 /* Assets.xcassets */,
 				98D24781277EFFF500F2B278 /* KAI.entitlements */,
-				98D9FC602CA57EC7008379A9 /* KAIApp.swift */,
-				98DD859E2CFE220C000BE727 /* apps */,
-				98DD85A02CFF788D000BE727 /* colors_dark_tint */,
 			);
 			path = KAI;
 			sourceTree = "<group>";
@@ -160,7 +160,7 @@
 			);
 			name = KAIWidget;
 			packageProductDependencies = (
-				9834D4AA2D25A308004BA7CB /* Services */,
+				984096D130C1C8D10075BD45 /* Services */,
 			);
 			productName = KAIWidgetExtension;
 			productReference = 9834D4912D259ED9004BA7CB /* KAIWidget.appex */;
@@ -182,7 +182,7 @@
 			);
 			name = KAI;
 			packageProductDependencies = (
-				98E2B96D2CA7187E00E7C594 /* Features */,
+				984096CF30C1C8CC0075BD45 /* Features */,
 			);
 			productName = KAI;
 			productReference = 98D24775277EFFF300F2B278 /* KAI.app */;
@@ -196,7 +196,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1610;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					9834D4902D259ED9004BA7CB = {
 						CreatedOnToolsVersion = 16.2;
@@ -243,8 +243,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				98D2477D277EFFF500F2B278 /* Assets.xcassets in Resources */,
-				98DD859F2CFE220C000BE727 /* apps in Resources */,
-				98DD85A12CFF788D000BE727 /* colors_dark_tint in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -265,6 +263,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9831E07630C46255004D7369 /* AppDelegate.swift in Sources */,
+				9831E07830C46288004D7369 /* MainWindow.swift in Sources */,
 				98D9FC612CA57EC7008379A9 /* KAIApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -410,6 +410,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -468,6 +469,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 			};
@@ -496,7 +498,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12;
-				MARKETING_VERSION = 1.1.1;
+				MARKETING_VERSION = 1.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alpha.tts.KAI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -530,7 +532,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12;
-				MARKETING_VERSION = 1.1.1;
+				MARKETING_VERSION = 1.1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alpha.tts.KAI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -572,13 +574,13 @@
 /* End XCConfigurationList section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9834D4AA2D25A308004BA7CB /* Services */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Services;
-		};
-		98E2B96D2CA7187E00E7C594 /* Features */ = {
+		984096CF30C1C8CC0075BD45 /* Features */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Features;
+		};
+		984096D130C1C8D10075BD45 /* Services */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Services;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

@@ -1,44 +1,52 @@
-//
-//  Updater.swift
-//  Features
-//
-//  Created by zm on 2024/9/26.
-//
-
 import Sparkle
-import SwiftUI
 
-public class Updater: NSObject {
+@MainActor
+public final class Updater: NSObject {
 
     private lazy var updaterController = SPUStandardUpdaterController(
         startingUpdater: false,
         updaterDelegate: self,
-        userDriverDelegate: .none
+        userDriverDelegate: nil
     )
-    
-    @AppStorage("includeBetaChannel")
-    public var includeBetaChannel = false
-    
+
+    private let betaKey = "includeBetaChannel"
+
+    public var includeBetaChannel: Bool {
+        get {
+            UserDefaults.standard.bool(forKey: betaKey)
+        }
+        set {
+            UserDefaults.standard.set(newValue, forKey: betaKey)
+        }
+    }
+
+    public var feedURL: URL? {
+        updaterController.updater.feedURL
+    }
+
+    public var canCheckForUpdates: Bool {
+        updaterController.updater.canCheckForUpdates
+    }
+
     public override init() {
         super.init()
         updaterController.startUpdater()
     }
-    
+
     public func check() {
-        updaterController.checkForUpdates(.none)
-    }
-    
-    public var feedURL: URL? {
-        updaterController.updater.feedURL
+        guard canCheckForUpdates else {
+            return
+        }
+
+        updaterController.checkForUpdates(nil)
     }
 }
 
 extension Updater: SPUUpdaterDelegate {
-    public func allowedChannels(for updater: SPUUpdater) -> Set<String> {
-        includeBetaChannel ? ["beta"]:[]
+
+    public func allowedChannels(
+        for updater: SPUUpdater
+    ) -> Set<String> {
+        includeBetaChannel ? ["beta"] : []
     }
-    
-//    public func feedURLString(for updater: SPUUpdater) -> String? {
-//        "https://raw.githubusercontent.com/ZzzM/AA/refs/heads/main/appcast.xml"
-//    }
 }
