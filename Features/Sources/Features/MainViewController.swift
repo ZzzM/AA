@@ -129,7 +129,7 @@ public final class MainViewController: NSViewController {
         top += 9
 
         // Hardware
-        addSection("Hardware", top: &top)
+       // addSection("Hardware", top: &top)
         setupHardwareCards(top: &top)
 
         // Hardware / Updater separator
@@ -138,7 +138,7 @@ public final class MainViewController: NSViewController {
         top += 9
 
         // Updater
-        addSection("Updater", top: &top)
+     //   addSection("Updater", top: &top)
         addFeedRow(top: &top)
         addBetaRow(top: &top)
 

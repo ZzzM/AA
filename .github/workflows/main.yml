@@ -8,7 +8,6 @@ on:
       
 env:
   SPARKLE_KEY: ${{ secrets.SPARKLE_KEY }}
-  PERSONAL_TOKEN: ${{ secrets.PERSONAL_TOKEN }}
   BARK_KEY: ${{ secrets.BARK_KEY }}
   BARK_HOST: ${{ secrets.BARK_HOST }}
 
@@ -40,12 +39,13 @@ jobs:
       uses: actions/github-script@v9
       if: startsWith(github.ref, 'refs/tags/')
       with:
-        github-token: ${{ env.PERSONAL_TOKEN }}
         script: |
-          github.rest.repos.requestPagesBuild({
-            owner: context.repo.owner,
+          const response = await github.rest.repos.requestPagesBuild({
+              owner: context.repo.owner,
               repo: context.repo.repo,
-            })
+          });
+
+          console.log(`GitHub Pages build requested: ${response.status}`);
 
     - name: Bark
       uses: shink/bark-action@v3

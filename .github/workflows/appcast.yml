@@ -30,7 +30,6 @@ jobs:
       - name: Rebuild 🚀 
         uses: actions/github-script@v7
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const response = await github.rest.repos.requestPagesBuild({
               owner: context.repo.owner,
