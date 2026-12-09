@@ -1,41 +1,10 @@
-# This is a basic workflow to help you get started with Actions
-
 name: Appcast
 
-
 on:
-  
   workflow_dispatch:
 
-  # release:
-  #   types: [published]
-
 jobs:
-
   build:
-    # The type of runner that the job will run on
-    runs-on: ubuntu-latest
-
-
+    runs-on: ubuntu-slim
     steps:
-    
-#       - name: test
-#         run: |
-#           build=123
-#           signature=UyGJkUXMfP21nmolTrtqGM8Gg2
-#           xz=`echo ${signature%\" *}`
-#           echo "<!--$build,${xz#*=\"}-->"
-              
-          
-      - name: Rebuild 🚀 
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const response = await github.rest.repos.requestPagesBuild({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-            });
-
-            console.log(`GitHub Pages build requested: ${response.status}`);
-
-          
+      - run: gh api repos/${{ github.repository }}/pages/builds -X POST
