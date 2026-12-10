@@ -1,31 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
     <channel>
-        <title>{{ site.github.project_title }}</title>
+        <title>{{ site.github.project_title | xml_escape }}</title>
+        <language>en</language>
+
+        {% assign flag = '<!--' %}
+
         {% for release in site.github.releases %}
             {% unless release.draft and page.release_only %}
-                {% assign flag = '<!--' %}
                 {% if release.body contains flag %}
-                    <item>
-                        <title>{{ release.name }}</title>
-                        <pubDate>{{ release.published_at | date_to_rfc822 }}</pubDate>
+                    {% assign body = release.body | split: flag %}
 
-                        {% if release.prerelease %}
-                        <sparkle:channel>beta</sparkle:channel>
-                        {% endif %}
+                    {% if body.size == 3 %}
+                        <item>
+                            <title>{{ release.name | xml_escape }}</title>
+                            <pubDate>{{ release.published_at | date_to_rfc822 }}</pubDate>
 
-                        {% assign body = release.body | split:flag %}
-                        {% assign description = body.first | strip %}
-                        <description xml:lang="en"><![CDATA[{{ description | markdownify }}]]></description>
+                            {% if release.prerelease %}
+                                <sparkle:channel>beta</sparkle:channel>
+                            {% endif %}
 
-                        {% if body.size > 2 %}
-                        {% assign description_zh = body[1] | strip %}
-                        <description xml:lang="zh"><![CDATA[{{ description_zh | markdownify }}]]></description>
-                        {% endif %}
+                            <description xml:lang="en"><![CDATA[{{ body[0] | strip | markdownify | replace: ']]>', ']]]]><![CDATA[>' }}]]></description>
+                            <description xml:lang="zh"><![CDATA[{{ body[1] | strip | markdownify | replace: ']]>', ']]]]><![CDATA[>' }}]]></description>
 
-                        {% assign enclosure = body.last | strip %}
-                        {{ enclosure }}
-                    </item>
+                            {{ body[2] | strip }}
+                        </item>
+                    {% endif %}
                 {% endif %}
             {% endunless %}
         {% endfor %}
