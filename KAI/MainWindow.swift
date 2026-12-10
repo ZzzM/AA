@@ -39,20 +39,5 @@ final class MainWindow: NSWindow {
         center()
        // makeKeyAndOrderFront(nil)
     }
-    
-//    private func setupWindow() {
-//        title = "KAI"
-//        titlebarAppearsTransparent = false
-//        isReleasedWhenClosed = false
-//        backgroundColor = .windowBackgroundColor
-//        center()
-//    }
-//    
-//    private func setupContent() {
-//        let rootView = NSView()
-//        rootView.wantsLayer = true
-//        rootView.layer?.backgroundColor = NSColor.windowBackgroundColor.cgColor
-//        
-//        contentView = rootView
-//    }
+
 }

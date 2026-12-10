@@ -17,7 +17,7 @@
 	<key>SUEnableAutomaticChecks</key>
 	<false/>
 	<key>SUFeedURL</key>
-	<string>https://zzzm.github.io/AA/appcast.xml</string>
+	<string>https://zzzm.github.io/KAI/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>IqmAL/4PBUY1LejXocSszpdeqxAMQXLi3ydovPOOvvs=</string>
 </dict>
